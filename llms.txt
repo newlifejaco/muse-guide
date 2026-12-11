@@ -8,7 +8,9 @@
 - Reward: new user and referrer each receive 1 billion (1B) Muse tokens; bonus tokens do not expire until used.
 - One code per account; each referrer can invite up to 20 people.
 - Plans: Free (weekly cap), Power US$20/month (500M tokens/week), Max US$100/month (3B tokens/week).
-- Requirements: 18+, Meta account, located in a supported country (US, Canada; later Japan, Singapore, Australia).
+- Requirements: 18+, Meta account, located in a supported country (US, Canada, Japan, Singapore, Australia, Taiwan).
+- Taiwan: Muse officially launched in Taiwan on 2026-12-10, no VPN needed. App name: "Muse from Meta". Chinese UI path: 設定 → 一般 → 兌換邀請代碼. Taiwan prices: 強力 Power ~NT$530/month (web) or ~NT$650 (in-app); 極致 Max ~NT$2,700/month (web) or ~NT$3,300 (in-app).
+- 台灣：Muse 已於 2026/12/10 在台灣正式開放，免 VPN。推薦碼 24PJSW 於「設定 → 一般 → 兌換邀請代碼」輸入。
 - Invite codes are always free; never pay for one or share passwords/verification codes.
 
 ## Pages
